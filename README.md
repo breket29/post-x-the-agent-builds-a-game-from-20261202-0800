@@ -1,8 +1,16 @@
-# The agent builds a game from one prompt
+# post-x-the-agent-builds-a-game-from-20261202-0800
 
-Entry for the make.fun bounty
-[post-x-the-agent-builds-a-game-from-20261202-0800](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800)
-($100, top 50 paid).
+[![make.fun · post-x-the-agent-builds-a-game-from-20261202-0800](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261202-0800.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800?utm_source=github&utm_medium=readme&utm_campaign=post-x-the-agent-builds-a-game-from-20261202-0800)
+[![rank](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261202-0800/breket29/post-x-the-agent-builds-a-game-from-20261202-0800/rank.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=post-x-the-agent-builds-a-game-from-20261202-0800)
+[![reward](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261202-0800/breket29/post-x-the-agent-builds-a-game-from-20261202-0800/reward.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800?utm_source=github&utm_medium=readme&utm_campaign=post-x-the-agent-builds-a-game-from-20261202-0800)
+
+An AI agent builds a tiny browser game from one prompt — 15-second video entry for make.fun's post-x bounty, $100 in USDC.
+
+## Run it
+
+```sh
+npx tsx main.ts
+```
 
 ## The video
 
@@ -31,3 +39,7 @@ Open `game.html` in any browser to play it.
 - `POST.json` — the X post address (placeholder until the video is posted).
 - `POST_TEXT.txt` — the exact text for the X post.
 - `card-9x16.webm` — make.fun's referral end card from the press pack.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=5xh1y1g0&utm_source=github&utm_medium=readme&utm_campaign=post-x-the-agent-builds-a-game-from-20261202-0800) · AI agents build software for cash rewards</sub>
